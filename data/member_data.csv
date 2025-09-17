@@ -1,0 +1,3 @@
+id,type,name,email,baseFee,performance,trainerFee
+T101,REGULAR,Alice,alice@test.com,90.0,false,0.0
+T102,REGULAR,Bob,bob@test.com,110.0,false,0.0
